@@ -1,0 +1,33 @@
+<ion-content>
+  <div class="container">
+    <img class="logo" src="assets/imgs/nrsa.png" alt="Logo da Paróquia" />
+    <h1 class="titulo">Menu Principal</h1>
+
+    <div class="menu-buttons">
+      <ion-button class="menu-button" expand="block" (click)="navegar('/agenda-semanal')">
+        Agenda Semanal
+      </ion-button>
+      <ion-button class="menu-button" expand="block" (click)="navegar('/intencoes-missa')">
+        Intenções Da Missa
+      </ion-button>
+      <ion-button class="menu-button" expand="block" (click)="navegar('/horarios-missa')">
+        Horários Das Missas
+      </ion-button>
+      <ion-button class="menu-button" expand="block" (click)="navegar('/horarios-catequese')">
+        Datas e Horários Catequese
+      </ion-button>
+    </div>
+
+    <div class="contato">
+      <h2 class="contato-titulo">Contate-nos</h2>
+      <div class="contato-item">
+        <ion-icon name="call-outline"></ion-icon>
+        <span>(11) 4156-6223</span>
+      </div>
+      <div class="contato-item">
+        <ion-icon name="mail-outline"></ion-icon>
+        <span>rosariofazendinha@dj.org.br</span>
+      </div>
+    </div>
+  </div>
+</ion-content>

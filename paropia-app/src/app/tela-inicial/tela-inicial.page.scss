@@ -1,0 +1,52 @@
+ion-content {
+  --background: #f5b678;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 24px;
+  text-align: center;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  width: 200px;
+  margin-bottom: 32px;
+
+  &.slide-down {
+    animation: slideDown 2s ease 0.5s both;
+  }
+}
+
+.welcome-text {
+  font-size: 25px;
+  font-weight: bold;
+  color: #005f8b;
+  margin-bottom: 40px;
+  line-height: 1.4;
+}
+
+.iniciar-btn {
+  --background: #005f8b;
+  --color: #dff6ff;
+  --border-radius: 8px;
+  width: 90%;
+  height: 60px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
